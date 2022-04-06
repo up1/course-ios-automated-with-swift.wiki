@@ -43,6 +43,12 @@ $fastlane ui_test
 ```
 
 
+Install [gcovr](https://gcovr.com/en/stable/installation.html)
+```
+$pip install gcovr
+```
+
+
 ## Testing with [Scan](https://docs.fastlane.tools/actions/scan/)
 ```
 $fastlane scan init
