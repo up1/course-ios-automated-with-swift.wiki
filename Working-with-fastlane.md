@@ -1,0 +1,34 @@
+## Install [Fastlane](https://docs.fastlane.tools/getting-started/ios/setup/)
+
+## Testing with [Scan](http://docs.fastlane.tools/actions/scan/#scan)
+```
+$fastlane scan init
+
+Successfully created './Scanfile'. Open the file using a code editor.
+
+
+$fastlane scan --help
+
+$fastlane scan
+```
+
+**Edit `./Scanfile`**
+```
+# For more information about this configuration visit
+# https://docs.fastlane.tools/actions/scan/#scanfile
+
+# In general, you can use the options available
+# fastlane scan --help
+
+# Remove the # in front of the line to enable the option
+
+# scheme("Example")
+
+# open_report(true)
+
+# clean(true)
+
+# Enable skip_build to skip debug builds for faster test performance
+skip_build(true)
+
+```
