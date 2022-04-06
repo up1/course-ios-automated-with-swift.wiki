@@ -1,6 +1,6 @@
 ## Install [Fastlane](https://docs.fastlane.tools/getting-started/ios/setup/)
 
-## Testing with [Scan](http://docs.fastlane.tools/actions/scan/#scan)
+## Testing with [Scan](https://docs.fastlane.tools/actions/scan/)
 ```
 $fastlane scan init
 
