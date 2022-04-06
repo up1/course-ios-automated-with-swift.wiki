@@ -37,15 +37,14 @@ platform :ios do
 end
 ```
 
-Run
-```
-$fastlane ui_test
-```
-
-
 Install [gcovr](https://gcovr.com/en/stable/installation.html)
 ```
 $pip install gcovr
+```
+
+Run
+```
+$fastlane ui_test
 ```
 
 
