@@ -1,5 +1,14 @@
 ## Install [Fastlane](https://docs.fastlane.tools/getting-started/ios/setup/)
 
+```
+$brew install fastlane
+```
+
+Init fastlane
+```
+$fastlane init
+```
+
 ## Testing with [Scan](https://docs.fastlane.tools/actions/scan/)
 ```
 $fastlane scan init
