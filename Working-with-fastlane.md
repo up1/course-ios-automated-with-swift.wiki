@@ -8,6 +8,40 @@ Init fastlane
 ```
 $fastlane init
 ```
+Edit file ``fastlane/Fastfile`
+```
+default_platform(:ios)
+
+platform :ios do
+  desc "Description of what the lane does"
+  lane :custom_lane do
+    # add actions here: https://docs.fastlane.tools/actions
+  end
+
+  lane :ui_test do
+    scan(
+        scheme: "XXX",
+        clean: true,
+        code_coverage: true,
+        device: "iPhone 13",
+        output_types: "html,junit",
+        skip_build: true
+    )
+    gcovr(
+      html: true,
+      html_details: true,
+      output: "./code-coverage/report.html"
+    )
+  end
+
+end
+```
+
+Run
+```
+$fastlane ui_test
+```
+
 
 ## Testing with [Scan](https://docs.fastlane.tools/actions/scan/)
 ```
