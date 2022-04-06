@@ -27,6 +27,11 @@ platform :ios do
         output_types: "html,junit",
         skip_build: true
     )
+    xcov(
+      workspace: "XXX.xcworkspace",
+      scheme: "XXX",
+      output_directory: "xcov_output"
+    )
     gcovr(
       html: true,
       html_details: true,
