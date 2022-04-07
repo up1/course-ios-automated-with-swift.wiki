@@ -52,36 +52,28 @@ Run
 $fastlane ui_test
 ```
 
+## [Snapshot](https://docs.fastlane.tools/actions/capture_ios_screenshots/)
 
-## Testing with [Scan](https://docs.fastlane.tools/actions/scan/)
 ```
-$fastlane scan init
+fastlane snapshot init
 
-Successfully created './Scanfile'. Open the file using a code editor.
+[✔] 🚀
+✅  Successfully created SnapshotHelper.swift './fastlane/SnapshotHelper.swift'
+✅  Successfully created new Snapfile at './fastlane/Snapfile'
+-------------------------------------------------------
+Open your Xcode project and make sure to do the following:
+1) Add a new UI Test target to your project
+2) Add the ./fastlane/SnapshotHelper.swift to your UI Test target
+   You can move the file anywhere you want
+3) Call `setupSnapshot(app)` when launching your app
 
+  let app = XCUIApplication()
+  setupSnapshot(app)
+  app.launch()
 
-$fastlane scan --help
+4) Add `snapshot("0Launch")` to wherever you want to trigger screenshots
+5) Add a new Xcode scheme for the newly created UITest target
+6) Add a Check to enable the `Shared` box of the newly created scheme
 
-$fastlane scan
-```
-
-**Edit `./Scanfile`**
-```
-# For more information about this configuration visit
-# https://docs.fastlane.tools/actions/scan/#scanfile
-
-# In general, you can use the options available
-# fastlane scan --help
-
-# Remove the # in front of the line to enable the option
-
-# scheme("Example")
-
-# open_report(true)
-
-# clean(true)
-
-# Enable skip_build to skip debug builds for faster test performance
-skip_build(true)
-
+More information: https://docs.fastlane.tools/getting-started/ios/screenshots/
 ```
